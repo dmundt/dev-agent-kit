@@ -12,11 +12,6 @@ The main coding agent implements. Toolkit agents are specialists.
 planner? -> main agent -> verify-change -> reviewer -> fix? -> precommit
 ```
 
-- `planner?`: non-trivial changes only.
-- `verify-change`: technical verification.
-- `reviewer`: independent finished-diff review.
-- `precommit`: final repository gate; never commits automatically.
-
 Exceptional paths:
 
 ```text
@@ -38,11 +33,18 @@ security-sensitive change -> security-reviewer
 - C: `c-memory`, `c-api`.
 - C++: `cpp-lifetime`, `cpp-api`.
 - Rust: `rust-unsafe`, `rust-api`.
+- HTML: `html-semantics`.
+- HTMX: `htmx-interactions`.
+- CSS: `css-layout`.
 
-Claude explicit selection:
+Use technology skills only when the changed code touches that concern.
+
+Claude explicit selection examples:
 
 ```text
-/go-concurrency review the current diff
+/html-semantics review the changed templates
+/htmx-interactions review this interaction
+/css-layout review the changed styles
 /verify-change
 /precommit
 ```

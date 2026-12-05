@@ -2,7 +2,7 @@
 
 Minimal shared engineering toolkit for Microsoft APM.
 
-Languages: Go, C, C++, Rust.
+Languages/technologies: Go, C, C++, Rust, HTML, HTMX, CSS.
 Targets: GitHub Copilot, Claude Code.
 
 ## Model
@@ -15,9 +15,9 @@ Targets: GitHub Copilot, Claude Code.
 
 ## Contents
 
-- 5 instruction policies: common + Go/C/C++/Rust.
+- Common and technology-specific instruction policies.
 - 4 agents: planner, reviewer, debugger, security-reviewer.
-- 11 focused skills.
+- Focused skills for verification, debugging, APIs, memory/lifetime, concurrency, unsafe code, HTML semantics, HTMX interactions, and CSS layout.
 
 ## Consumer install
 

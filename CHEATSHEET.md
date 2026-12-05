@@ -26,6 +26,9 @@ planner? -> main agent -> verify-change -> reviewer -> fix? -> precommit
 - C: `c-memory`, `c-api`.
 - C++: `cpp-lifetime`, `cpp-api`.
 - Rust: `rust-unsafe`, `rust-api`.
+- HTML: `html-semantics`.
+- HTMX: `htmx-interactions`.
+- CSS: `css-layout`.
 
 ## APM
 
