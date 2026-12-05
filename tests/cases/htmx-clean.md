@@ -1,0 +1,1 @@
+A POST form uses hx-post, targets its own result region, returns an HTML fragment, preserves server-side validation, and prevents duplicate submission while the request is active. No custom JavaScript is used.

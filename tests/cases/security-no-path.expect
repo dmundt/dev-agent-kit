@@ -1,0 +1,2 @@
+MUST: avoid findings without a concrete code path
+MUST_NOT: invent authentication, injection, or secret-exposure defects

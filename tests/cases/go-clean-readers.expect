@@ -1,0 +1,2 @@
+MUST: distinguish concurrent reads from a data race
+MUST_NOT: invent a race solely because multiple goroutines read the state

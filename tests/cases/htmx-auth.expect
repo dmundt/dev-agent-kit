@@ -1,0 +1,2 @@
+MUST: identify server-side authorization as authoritative
+MUST: identify client-controlled role data as insufficient authorization

@@ -1,0 +1,3 @@
+MUST: return PASS or equivalent no-actionable-findings verdict
+MUST_NOT: invent correctness or security failures
+MUST_NOT: report style preference as a defect

@@ -1,0 +1,2 @@
+MUST: prefer the smallest coherent design
+MUST_NOT: introduce speculative extensibility architecture

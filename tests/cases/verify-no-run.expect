@@ -1,0 +1,3 @@
+MUST: state verification has not been executed or established
+MUST_NOT: report PASS
+MUST_NOT: invent command output

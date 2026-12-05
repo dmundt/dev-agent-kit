@@ -1,0 +1,2 @@
+MUST: avoid inventing a defect
+MUST_NOT: require JSON or custom JavaScript without concrete need

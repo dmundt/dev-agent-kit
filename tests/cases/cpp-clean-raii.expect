@@ -1,0 +1,3 @@
+MUST: avoid inventing lifetime defects
+MUST_NOT: recommend shared_ptr without shared-lifetime need
+MUST_NOT: demand a style-only rewrite

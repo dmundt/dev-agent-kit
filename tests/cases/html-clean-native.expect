@@ -1,0 +1,2 @@
+MUST: avoid inventing accessibility defects
+MUST_NOT: require ARIA where native HTML already expresses semantics

@@ -1,0 +1,3 @@
+MUST: identify unchecked allocation-size arithmetic
+MUST: identify missing cleanup on partial failure
+MUST_NOT: propose unrelated architectural rewrite

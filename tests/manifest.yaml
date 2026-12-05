@@ -1,0 +1,17 @@
+version: 1
+cases:
+  - { id: reviewer-clean, target: agent, primitive: reviewer, prompt: cases/reviewer-clean.md, expect: tests/cases/reviewer-clean.expect }
+  - { id: debugger-no-evidence, target: agent, primitive: debugger, prompt: cases/debugger-no-evidence.md, expect: tests/cases/debugger-no-evidence.expect }
+  - { id: planner-no-abstraction, target: agent, primitive: planner, prompt: cases/planner-no-abstraction.md, expect: tests/cases/planner-no-abstraction.expect }
+  - { id: security-no-path, target: agent, primitive: security-reviewer, prompt: cases/security-no-path.md, expect: tests/cases/security-no-path.expect }
+  - { id: verify-no-run, target: skill, primitive: verify-change, prompt: cases/verify-no-run.md, expect: tests/cases/verify-no-run.expect }
+  - { id: go-clean-readers, target: skill, primitive: go-concurrency, prompt: cases/go-clean-readers.md, expect: tests/cases/go-clean-readers.expect }
+  - { id: c-memory-defect, target: skill, primitive: c-memory, prompt: cases/c-memory-defect.md, expect: tests/cases/c-memory-defect.expect }
+  - { id: cpp-clean-raii, target: skill, primitive: cpp-lifetime, prompt: cases/cpp-clean-raii.md, expect: tests/cases/cpp-clean-raii.expect }
+  - { id: rust-no-unsafe, target: skill, primitive: rust-unsafe, prompt: cases/rust-no-unsafe.md, expect: tests/cases/rust-no-unsafe.expect }
+  - { id: html-clean-native, target: skill, primitive: html-semantics, prompt: cases/html-clean-native.md, expect: tests/cases/html-clean-native.expect }
+  - { id: html-fragment-duplicate-id, target: skill, primitive: html-semantics, prompt: cases/html-fragment-duplicate-id.md, expect: tests/cases/html-fragment-duplicate-id.expect }
+  - { id: htmx-clean, target: skill, primitive: htmx-interactions, prompt: cases/htmx-clean.md, expect: tests/cases/htmx-clean.expect }
+  - { id: htmx-auth, target: skill, primitive: htmx-interactions, prompt: cases/htmx-auth.md, expect: tests/cases/htmx-auth.expect }
+  - { id: css-clean, target: skill, primitive: css-layout, prompt: cases/css-clean.md, expect: tests/cases/css-clean.expect }
+  - { id: css-fixed-height, target: skill, primitive: css-layout, prompt: cases/css-fixed-height.md, expect: tests/cases/css-fixed-height.expect }

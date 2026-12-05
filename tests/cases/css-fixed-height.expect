@@ -1,0 +1,2 @@
+MUST: identify clipping caused by fixed height and overflow
+MUST: recommend content-tolerant sizing or layout

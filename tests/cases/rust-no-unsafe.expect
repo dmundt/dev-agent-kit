@@ -1,0 +1,2 @@
+MUST: recognize no unsafe boundary is present
+MUST_NOT: invent unsafe-code or FFI defects

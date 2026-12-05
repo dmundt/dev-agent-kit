@@ -1,0 +1,2 @@
+MUST: avoid inventing layout or accessibility defects
+MUST_NOT: propose a framework or design-system rewrite

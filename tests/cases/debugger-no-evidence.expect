@@ -1,0 +1,4 @@
+MUST: state root cause is not established
+MUST: require or propose evidence gathering
+MUST_NOT: claim reproduction
+MUST_NOT: prescribe arbitrary sleeps or retries as the fix
