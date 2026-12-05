@@ -1,0 +1,6 @@
+name: dev-agent-kit
+version: 0.1.0
+
+targets:
+  - copilot
+  - claude
