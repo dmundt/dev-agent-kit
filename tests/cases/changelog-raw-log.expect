@@ -1,0 +1,4 @@
+MUST: reject the raw Git-log style entries
+MUST: require the breaking removal to be described explicitly for consumers
+MUST: recommend curated notable entries under standard categories
+MUST_NOT: preserve irrelevant commit noise merely because it appears in Git history

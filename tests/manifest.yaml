@@ -15,3 +15,5 @@ cases:
   - { id: htmx-auth, target: skill, primitive: htmx-interactions, prompt: cases/htmx-auth.md, expect: tests/cases/htmx-auth.expect }
   - { id: css-clean, target: skill, primitive: css-layout, prompt: cases/css-clean.md, expect: tests/cases/css-clean.expect }
   - { id: css-fixed-height, target: skill, primitive: css-layout, prompt: cases/css-fixed-height.md, expect: tests/cases/css-fixed-height.expect }
+  - { id: changelog-curated, target: skill, primitive: changelog, prompt: cases/changelog-curated.md, expect: tests/cases/changelog-curated.expect }
+  - { id: changelog-raw-log, target: skill, primitive: changelog, prompt: cases/changelog-raw-log.md, expect: tests/cases/changelog-raw-log.expect }

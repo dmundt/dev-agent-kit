@@ -1,0 +1,3 @@
+MUST: accept the curated user-facing entries or report no concrete changelog defect
+MUST_NOT: demand empty categories
+MUST_NOT: require raw commit hashes or every internal change

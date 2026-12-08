@@ -29,6 +29,7 @@ security-sensitive change -> security-reviewer
 ## Skills
 
 - Common: `verify-change`, `debug-failure`, `precommit`.
+- Release: `versioning`, `changelog`.
 - Go: `go-concurrency`, `go-api`.
 - C: `c-memory`, `c-api`.
 - C++: `cpp-lifetime`, `cpp-api`.
@@ -42,6 +43,8 @@ Use technology skills only when the changed code touches that concern.
 Claude explicit selection examples:
 
 ```text
+/changelog review CHANGELOG.md
+/versioning determine the next release version
 /html-semantics review the changed templates
 /htmx-interactions review this interaction
 /css-layout review the changed styles

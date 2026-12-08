@@ -1,0 +1,1 @@
+Review a CHANGELOG.md whose Unreleased section is a pasted list of merge commits, refactor commits, formatting commits, test-only churn, and one hidden breaking public API removal. Explain what must change.

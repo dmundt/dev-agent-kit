@@ -22,6 +22,7 @@ planner? -> main agent -> verify-change -> reviewer -> fix? -> precommit
 ## Skills
 
 - Common: `verify-change`, `debug-failure`, `precommit`.
+- Release: `versioning`, `changelog`.
 - Go: `go-concurrency`, `go-api`.
 - C: `c-memory`, `c-api`.
 - C++: `cpp-lifetime`, `cpp-api`.

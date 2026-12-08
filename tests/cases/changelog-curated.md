@@ -1,0 +1,1 @@
+Review an Unreleased changelog containing one concise Added entry for a new public command and one Fixed entry describing a user-visible crash that no longer occurs. The sections are non-empty, use standard Keep a Changelog categories, and contain no raw commit messages. Report only concrete defects.
